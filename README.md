@@ -85,4 +85,6 @@ Exact workbook retrieval dates and park-specific export URLs remain undocumented
 
 This workflow reconstructs the analysis from supplied workbooks and saved exports. It may differ byte for byte from pre-reconstruction RStudio code; chart typography and spacing may differ.
 
-No software license has been selected for this staged release. Source-data attribution is documented separately in the provenance record.
+This repository does not include a license file, and no open-source license has been selected. Visit counts come from National Park Service Visitor Use Statistics; source attribution and the remaining provenance gaps are documented in [Provenance.md](Provenance.md).
+
+The portfolio case study for this project is at https://www.atsgeo.com/project-seasonal-visitation.html.
