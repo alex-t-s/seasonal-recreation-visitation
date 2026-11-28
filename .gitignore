@@ -1,0 +1,18 @@
+# R sessions and generated rerun outputs
+.RData
+.Rhistory
+.Ruserdata
+.Rproj.user/
+Output/
+# Private records, archives, local logs and credentials
+Private*/
+**/Private*/
+Archive/
+*.zip
+*.log
+.env
+.env.*
+*.pem
+*.key
+Thumbs.db
+.DS_Store
