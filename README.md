@@ -81,7 +81,7 @@ Joshua Tree's March average is 410,905.2 visits. Yosemite's August average is 53
 
 These are park-wide recreation visit counts, not unique visitors, site-level crowding measures, or forecasts.
 The results provide a historical baseline for reviewing seasonal staffing and visitor information; actual adoption by park teams was not established. Causes were not tested.
-Exact workbook retrieval dates and park-specific export URLs remain undocumented; timestamps are not evidence of retrieval dates. See [Provenance.md](Provenance.md).
+The four workbooks were downloaded from the NPS IRMA site (`irma.nps.gov`) on November 17, 2026, during initial project preparation on November 17–18. The park-specific export URLs were not recorded. See [Provenance.md](Provenance.md) for the evidence, the project timeline, and the remaining gaps.
 
 This workflow reconstructs the analysis from supplied workbooks and saved exports. It may differ byte for byte from pre-reconstruction RStudio code; chart typography and spacing may differ.
 
